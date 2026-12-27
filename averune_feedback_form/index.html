@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101d50" />
+  <meta name="description" content="Share your feedback on the AVERUNE Ecosystem launch webinar." />
+  <title>AVERUNE | Your Feedback Matters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="AVERUNE home">
+        <img src="assets/averune-logo.webp" alt="AVERUNE — Ideas into Impact" />
+      </a>
+    </header>
+
+    <section class="hero">
+      <h1>Your thoughts.<br><span>Our next chapter.</span></h1>
+      <p class="hero-copy">Thank you for being part of the beginning. Your feedback will help us shape a more meaningful AVERUNE experience.</p>
+    </section>
+
+    <section class="form-card" aria-label="Webinar feedback form">
+      <div class="card-top">
+        <div>
+          <p class="section-kicker">FEEDBACK FORM</p>
+          <h2>How was your experience?</h2>
+          <p class="muted">Please complete every field and tell us what worked and what we can make better.</p>
+        </div>
+        <div class="progress-wrap">
+          <span id="progress-label">0% completed</span>
+          <div class="progress-track"><div id="progress-bar"></div></div>
+        </div>
+      </div>
+
+      <form id="feedback-form">
+        <div class="form-section">
+          <div class="section-heading"><span class="step">01</span><div><h3>A little about you</h3><p>Optional details help us understand our audience.</p></div></div>
+          <div class="field-grid">
+            <label class="field"><span>Your name <b>*</b></span><input type="text" name="name" placeholder="Enter your name" autocomplete="name" maxlength="100" required></label>
+            <label class="field"><span>Email address <b>*</b></span><input type="email" name="email" placeholder="you@example.com" autocomplete="email" maxlength="150" required></label>
+          </div>
+          <label class="field"><span>Which best describes you?</span>
+            <select name="role" required>
+              <option value="">Select your role</option>
+              <option>Student</option><option>Working professional</option><option>Founder / Entrepreneur</option><option>Educator</option><option>Technology enthusiast</option><option>Other</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="form-section">
+          <div class="section-heading"><span class="step">02</span><div><h3>Rate your experience</h3><p>Choose a rating for each area.</p></div></div>
+          <div class="rating-list">
+            <div class="rating-row"><div><strong>Overall webinar experience</strong><small>How would you rate the session overall?</small></div><div class="stars" data-name="overall" role="radiogroup" aria-label="Overall webinar experience"></div></div>
+            <div class="rating-row"><div><strong>Clarity of the AVERUNE vision</strong><small>Was our purpose and direction clear?</small></div><div class="stars" data-name="clarity" role="radiogroup" aria-label="Clarity of the AVERUNE vision"></div></div>
+            <div class="rating-row"><div><strong>Presentation and engagement</strong><small>How engaging was the session?</small></div><div class="stars" data-name="engagement" role="radiogroup" aria-label="Presentation and engagement"></div></div>
+            <div class="rating-row"><div><strong>Relevance to your interests</strong><small>Did the ideas feel useful to you?</small></div><div class="stars" data-name="relevance" role="radiogroup" aria-label="Relevance to your interests"></div></div>
+          </div>
+          <p class="rating-hint">All ratings are required · 1 = Needs improvement · 5 = Excellent</p>
+        </div>
+
+        <div class="form-section">
+          <div class="section-heading"><span class="step">03</span><div><h3>Tell us more</h3><p>Your perspective can help us make the next step better.</p></div></div>
+          <label class="field"><span>What did you like most about the webinar? <b>*</b></span><textarea name="liked" required rows="3" placeholder="A topic, idea, moment, or anything that stood out..." maxlength="1500"></textarea></label>
+          <label class="field"><span>What could we improve? <b>*</b></span><textarea name="improve" required rows="3" placeholder="Tell us what could have made the experience better..." maxlength="1500"></textarea></label>
+          <label class="field"><span>What would you like to see from AVERUNE next?</span>
+            <select name="future" required>
+              <option value="">Choose what interests you most</option>
+              <option>Hands-on workshops and learning sessions</option><option>Innovation challenges and hackathons</option><option>Mentorship and expert sessions</option><option>Community collaboration and networking</option><option>Building real-world projects and prototypes</option><option>Startup and entrepreneurship guidance</option><option>Something else</option>
+            </select>
+          </label>
+          <label class="field"><span>Any other suggestions? <b>*</b></span><textarea name="suggestions" required rows="3" placeholder="Anything else you'd like us to know..." maxlength="1500"></textarea></label>
+        </div>
+
+        <div class="form-section recommend-section">
+          <div class="section-heading"><span class="step">04</span><div><h3>One last question</h3><p>Would you recommend AVERUNE to a friend?</p></div></div>
+          <div class="choice-group">
+            <label class="choice"><input type="radio" name="recommend" value="Definitely" required><span>Definitely</span></label>
+            <label class="choice"><input type="radio" name="recommend" value="Maybe"><span>Maybe</span></label>
+            <label class="choice"><input type="radio" name="recommend" value="Not yet"><span>Not yet</span></label>
+          </div>
+        </div>
+
+        <div class="submit-area">
+          <p><span class="privacy-icon">◇</span> Your feedback will be used only to improve the AVERUNE experience.</p>
+          <button class="submit-btn" type="submit"><span>Submit feedback</span><b>↗</b></button>
+          <small class="required-note">Fields marked * are required.</small>
+        </div>
+      </form>
+
+      <div class="success-panel" id="success-panel" hidden>
+        <div class="success-mark">✓</div>
+        <p class="section-kicker">RESPONSE RECEIVED</p>
+        <h2>Thank you for being part of our beginning.</h2>
+        <p>Your voice matters. Your feedback will help turn more ideas into impact.</p>
+        <div class="success-brand"><img src="assets/averune-logo.webp" alt="AVERUNE logo"></div>
+        <button type="button" class="text-button" id="another-response">Send another response</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>AVERUNE</span><span>Ideas into Impact.</span><span>Learn · Create · Innovate · Impact</span>
+    </footer>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
